@@ -12,7 +12,7 @@
 <p align="center">
   <img src="IMG_4179.jpg" width="33%" alt="Artwork 1"/>   <img src="IMG_3904.PNG" width="24.5%" alt="Artwork 1"/>   <img src="IMG_7571.jpg" width="30%" alt="Artwork 1"/><br/><br/>
   <img src="IMG_2372.jpg" width="26%" alt="Artwork 2"/>   <img src="IMG_4137.jpg" width="25%" alt="Artwork 1"/>   <img src="IMG_2374.jpg" width="45%" alt="Artwork 1"/><br/><br/>
- <img src="sb4.jpeg" width="25.5%" alt="Artwork 1"/>   <img src="sb2.jpg" width="21.8%" alt="Artwork 1"/>   <img src="sb3.jpeg" width="25.8%" alt="Artwork 1"/>   <img src="sb1.jpg" width="25.3%" alt="Artwork 1"/><br/><br/><img src="IMG_4351.jpg" width="25.5%" alt="Artwork 2"/>   <img src="IMG_7568.jpg" width="23.5%" alt="Artwork 1"/>   <img src="IMG_7569.jpg" width="23.2%" alt="Artwork 3"/>   <img src="IMG_4720.jpg" width="26%" alt="Artwork 1"/>
+ <img src="sb4.jpeg" width="25.4%" alt="Artwork 1"/>   <img src="sb2.jpg" width="21.7%" alt="Artwork 1"/>   <img src="sb3.jpeg" width="25.6%" alt="Artwork 1"/>   <img src="sb1.jpg" width="25.1%" alt="Artwork 1"/><br/><br/><img src="IMG_4351.jpg" width="25.3%" alt="Artwork 2"/>   <img src="IMG_7568.jpg" width="23.4%" alt="Artwork 1"/>   <img src="IMG_7569.jpg" width="23.1%" alt="Artwork 3"/>   <img src="IMG_4720.jpg" width="25.8%" alt="Artwork 1"/>
   
 </p>
 
@@ -56,7 +56,7 @@
 <h2 align="center">𝑭𝑳𝑰𝑪𝑲𝑺</h2>
 
 <p align="center">
-  <img src="mod1.jpeg" width="24%" alt="Artwork 1"/>   <img src="mod2.jpeg" width="24.75%" alt="Artwork 1"/>   <img src="mod3.jpg" width="24%" alt="Artwork 2"/>   <img src="mod4.jpg" width="24%" alt="Artwork 2"/><br/><br/>
+  <img src="mod1.jpeg" width="23.9%" alt="Artwork 1"/>   <img src="mod2.jpeg" width="24.7%" alt="Artwork 1"/>   <img src="mod3.jpg" width="23.9%" alt="Artwork 2"/>   <img src="mod4.jpg" width="23.9%" alt="Artwork 2"/><br/><br/>
   <img src="m11.jpeg" width="25%" alt="Artwork 1"/>   <img src="m12.JPG" width="25.2%" alt="Artwork 1"/>   <img src="m14.jpg" width="23.8%" alt="Artwork 2"/>   <img src="m13.jpg" width="22.4%" alt="Artwork 2"/><br/><br/>
   <img src="IMG_3406.jpg" width="44.25%" alt="Artwork 1"/>   <img src="IMG_3583 (1).jpg" width="25%" alt="Artwork 1"/>   <img src="IMG_3428.jpg" width="25%" alt="Artwork 2"/><br/><br/>
   <img src="IMG_3373.jpg" width="24%" alt="Artwork 3"/>   <img src="IMG_3357.jpg" width="24%" alt="Artwork 1"/>   <img src="IMG_8951.jpg" width="49.25%" alt="Artwork 1"/>
